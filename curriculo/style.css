@@ -1,0 +1,112 @@
+/* ESTRUTURA GERAL
+elemento
+|- elemento-esquerda
+|- elemento-direita
+|- elemento-elemento2
+*/
+
+.box {
+    background-color: lightblue;
+    border: 1px solid black;
+    min-height: 40px;
+    font-size: 2rem;
+    display: grid;
+    place-items: center;
+}
+
+.box-esquerda {
+    background-color: rgb(111, 174, 174);
+    justify-items: start;
+    align-content: start;
+    min-height: 30px;
+    height: auto;
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+
+.box-geral-direita{
+    height: 100%;
+    background-color: lightblue;
+    justify-items: start;
+    align-content: start;
+    padding-top: 15px;
+    padding-left: 10px;
+}
+
+.titulo-esquerda {
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.texto-esquerda {
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.texto-direita {
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+.botao-certif {
+    min-height: 10px;
+    min-width: 20px;
+    font-size: 12px !important;
+    font-family: Arial, Helvetica, sans-serif !important;
+}
+
+.card-direita{
+    background-color: rgb(224, 243, 250) !important;
+    width: 98%;
+    min-height: 20px;
+    line-height: 1;
+    padding-bottom: 1px;
+}
+
+.card-certif {
+    background-color: rgb(184, 241, 241) !important;
+    width: 98%;
+    min-height: 20px;
+    line-height: 1;
+    padding-bottom: 1px;
+}
+
+.card-titulo {
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card-texto {
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.modal-certif {
+    padding-top: 10px;
+    padding-bottom: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.modal-titulo {
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.modal-texto {
+    line-height: 1.5;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.lista-direita{
+    list-style-type: disc;
+    margin-left: 30px;
+    padding-left: 0;
+}
+
+.lista-direita li{
+    margin-bottom: 5px;
+    font-size: 14px
+}

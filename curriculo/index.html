@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Gustavo Gomes Alves">
+    <title>Currículo</title>
+    <link href="style.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <div class="container mt-4">
+        <div class="row gy-1 mb-4">
+            <div class="col-3"> <!-- ESQUERDA -->
+                <!-- CONTATOS -->
+                <div class="box box-esquerda ps-2 pt-1 pb-1 pe-1 mt-5" style="border-top-left-radius: 10px;">
+                    <p class="titulo-esquerda mb-1"><strong>Contato</strong></p>
+                    <div class="pt-1 ps-2"> <!-- CONTAINER CONTATOS -->
+                        <p class="texto-esquerda"><i class="bi bi-telephone-fill"></i> (22) 99971-3854</p>
+                        <p class="texto-esquerda"><i class="bi bi-envelope-at me-2"></i>gusgalves084@gmail.com</p>
+                        <p class="texto-esquerda"><i class="bi bi-globe me-2"></i><a href="https://www.linkedin.com/in/gustavo-gomes-alves-121008227/">LinkedIn</a></p>
+                    </div>
+                </div>
+
+
+                <!-- COMPETÊNCIAS -->
+                <div class="box box-esquerda ps-2 pt-1" style="border-top: 1px; min-height: 40px;">
+                    <p class="titulo-esquerda mt-1 mb-1"><i class="bi-lightbulb" style="font-size: 20px; color: black;"></i> Principais competências</p>
+                    <ul> <!-- LISTA COMPETÊNCIAS -->
+                        <li class="texto-esquerda">Java</li>
+                        <li class="texto-esquerda">C</li>
+                        <li class="texto-esquerda">SQL</li>
+                        <li class="texto-esquerda">Inglês (nível fluente)</li>
+                        <li class="texto-esquerda">Pacote Office</li>
+                    </ul>
+                </div>
+
+
+                <!-- CERTIFICAÇÕES -->
+                <div class="box box-esquerda ps-2 pt-1 pe-1" style="border-top: 1px; border-bottom-left-radius: 10px;">
+                    <p class="titulo-esquerda mt-1 mb-2"><i class="bi-patch-check-fill" style="font-size: 20px; color: black;"></i> Certificações</p>
+                    <!-- CARDS CERTIFICAÇÕES -->
+                    <div class="card shadow-sm card-certif mb-2"> <!-- CARD 1 -->
+                        <div class="card-body">
+                            <p class="card-titulo">Interactivity with JavaScript and jQuery<br></p> <!-- TÍTULO CERTIFICADO -->
+                            <p class="card-texto">Coursera - UC Davis</p>
+                            <button class="btn btn-primary botao-certif" data-bs-toggle="modal" data-bs-target="#modal_certif1">Ver</button>
+                            
+                            <div class="modal fade" id="modal_certif1">
+                                <div class="modal-dialog">
+                                    <div class="modal-content modal-certif">
+                                        <div class="card-header"><p class="modal-titulo">Interactivity with JavaScript and jQuery</p></div>
+                                        <div class="card-body"><p class="modal-texto">Emitido em abr. de 2022.</p><a class="btn btn-link" href="https://www.coursera.org/account/accomplishments/certificate/JQBM4JWG749C"><span class="modal-texto">Exibir credencial</span></a></div>
+                                        <div class="modal-footer">
+                                            <button class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card card-certif shadow-sm mb-2"> <!-- CARD 2 -->
+                        <div class="card-body">
+                            <p class="card-titulo">Animation with JavaScript and jQuery<br></p> <!-- TÍTULO CERTIFICADO -->
+                            <p class="card-texto">Coursera - UC Davis</p>
+                            <button class="btn btn-primary botao-certif" data-bs-toggle="modal" data-bs-target="#modal_certif2">Ver</button>
+                            
+                            <div class="modal fade" id="modal_certif2">
+                                <div class="modal-dialog">
+                                    <div class="modal-content modal-certif">
+                                        <div class="card-header"><p class="modal-titulo">Animation with JavaScript and jQuery</p></div>
+                                        <div class="card-body"><p class="modal-texto">Emitido em jan. de 2022.</p><a class="btn btn-link" href="https://www.coursera.org/account/accomplishments/certificate/A5H38TGRQUJA"><span class="modal-texto">Exibir credencial</span></a></div>
+                                        <div class="modal-footer">
+                                            <button class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card card-certif shadow-sm mb-2"> <!-- CARD 3 -->
+                        <div class="card-body">
+                            <p class="card-titulo">JavaScript Basics<br></p> <!-- TÍTULO CERTIFICADO -->
+                            <p class="card-texto">Coursera - UC Davis</p>
+                            <button class="btn btn-primary botao-certif" data-bs-toggle="modal" data-bs-target="#modal_certif3">Ver</button>
+                            
+                            <div class="modal fade" id="modal_certif3">
+                                <div class="modal-dialog">
+                                    <div class="modal-content modal-certif">
+                                        <div class="card-header"><p class="modal-titulo">JavaScript Basics</p></div>
+                                        <div class="card-body"><p class="modal-texto">Emitido em nov. de 2021.</p><a class="btn btn-link" href="https://www.coursera.org/account/accomplishments/certificate/GHHJDSBPH36G"><span class="modal-texto">Exibir credencial</span></a></div>
+                                        <div class="modal-footer">
+                                            <button class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card card-certif shadow-sm mb-2"> <!-- CARD 4 -->
+                        <div class="card-body">
+                            <p class="card-titulo">Inglês - Nível Master<br></p> <!-- TÍTULO CERTIFICADO -->
+                            <p class="card-texto">Cultura Inglesa</p>
+                            <button class="btn btn-primary botao-certif" data-bs-toggle="modal" data-bs-target="#modal_certif4">Ver</button>
+                            
+                            <div class="modal fade" id="modal_certif4">
+                                <div class="modal-dialog">
+                                    <div class="modal-content modal-certif">
+                                        <div class="card-header"><p class="modal-titulo">Inglês - Nível Master</p></div>
+                                        <div class="card-body"><p class="modal-texto">Emitido em dez. de 2020.</p></div>
+                                        <div class="modal-footer">
+                                            <button class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card card-certif shadow-sm mb-2"> <!-- CARD 5 -->
+                        <div class="card-body">
+                            <p class="card-titulo">EF SET Certificate™<br></p> <!-- TÍTULO CERTIFICADO -->
+                            <p class="card-texto">EF</p>
+                            <button class="btn btn-primary botao-certif" data-bs-toggle="modal" data-bs-target="#modal_certif5">Ver</button>
+                            
+                            <div class="modal fade" id="modal_certif5">
+                                <div class="modal-dialog">
+                                    <div class="modal-content modal-certif">
+                                        <div class="card-header"><p class="modal-titulo">EF SET Certificate™</p></div>
+                                        <div class="card-body"><p class="modal-texto">Emitido em dez. de 2023.</p><a class="btn btn-link" href="https://www.efset.org/cert/qqCyqv"><span class="modal-texto">Exibir credencial</span></a></div>
+                                        <div class="modal-footer">
+                                            <button class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card card-certif shadow-sm mb-2"> <!-- CARD 6 -->
+                        <div class="card-body">
+                            <p class="card-titulo">Operador de Computador<br></p> <!-- TÍTULO CERTIFICADO -->
+                            <p class="card-texto">Conexão Cursos</p>
+                            <button class="btn btn-primary botao-certif" data-bs-toggle="modal" data-bs-target="#modal_certif6">Ver</button>
+                            
+                            <div class="modal fade" id="modal_certif6">
+                                <div class="modal-dialog">
+                                    <div class="modal-content modal-certif">
+                                        <div class="card-header"><p class="modal-titulo">Operador de Computador</p></div>
+                                        <div class="card-body"><p class="modal-texto">Emitido em out. de 2018.</p></div>
+                                        <div class="modal-footer">
+                                            <button class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card card-certif shadow-sm mb-2"> <!-- CARD 7 -->
+                        <div class="card-body">
+                            <p class="card-titulo">Game Designer Básico<br></p> <!-- TÍTULO CERTIFICADO -->
+                            <p class="card-texto">Conexão Cursos</p>
+                            <button class="btn btn-primary botao-certif" data-bs-toggle="modal" data-bs-target="#modal_certif7">Ver</button>
+                            
+                            <div class="modal fade" id="modal_certif7">
+                                <div class="modal-dialog">
+                                    <div class="modal-content modal-certif">
+                                        <div class="card-header"><p class="modal-titulo">Game Designer Básico</p></div>
+                                        <div class="card-body"><p class="modal-texto">Emitido em out. de 2014.</p></div>
+                                        <div class="modal-footer">
+                                            <button class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-9"> <!-- DIREITA -->
+                <div class="box box-geral-direita pt-4 ps-4 pe-2 pb-3">
+                    <p style="font-size: 40px;"><strong>GUSTAVO GOMES ALVES</strong></p>
+                    <p style="font-size: 30px;">Serra, Espírito Santo, Brasil</p>
+
+                    <div class="card card-direita shadow-sm mb-4">
+                        <h2 class="card-header" style="font-size: 18px;">Sobre</h2>
+                        <div class="card-body">
+                            <p class="texto-direita">
+                                Estudante do 5º período de Sistemas de Informação (IFES – Campus Serra).
+                                Interesse em Desenvolvimento Backend, Tecnologia aplicada a ambientes corporativos
+                                e Desenvolvimento de Games.<br> Principais competências técnicas:</p>
+                            <ul class="lista-direita">
+                                <li>Java (intermediário)</li>
+                                <li>Spring Boot (em aprendizado e aplicação prática)</li>
+                                <li>C, Python e JavaScript (intermediário)</li>
+                                <li>HTML e CSS (básico)</li>
+                                <li>Git e versionamento</li>
+                                <li>Fundamentos de APIs REST</li>
+                                <li>Noções de Docker</li>
+                            </ul>
+                            <p class="texto-direita">Diferenciais:</p>
+                            <ul class="lista-direita">
+                                <li>Inglês fluente (leitura, escrita e conversação)</li>
+                                <li>Forte base em lógica e resolução de problemas</li>
+                                <li>Facilidade de aprendizado e adaptação a novas ferramentas</li>
+                                <li>Organização e foco em eficiência de processos</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card card-direita shadow-sm">
+                        <h2 class="card-header" style="font-size: 18px;">Expectativa para daqui a 5 anos</h2>
+                        <div class="card-body">
+                            <p class="texto-direita">Pretendo atuar como desenvolvedor e aprofundar
+                                meus conhecimentos nas ferramentas que utilizo hoje, assim como buscar
+                                outras que possbilitarão meu crescimento futuro.<br>
+                                No momento, estudo também os fundamentos de desenvolvimento de jogos e ilustração,
+                                visando ser capaz de criar meus próprios projetos e um dia publicá-los, com grandes
+                                expectativas para os próximos 5 anos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
